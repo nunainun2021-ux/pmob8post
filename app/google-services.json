@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "515689058078",
+    "firebase_url": "https://ainunprak8-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "ainunprak8",
+    "storage_bucket": "ainunprak8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515689058078:android:8f38dc3cab7d508549030f",
+        "android_client_info": {
+          "package_name": "com.ainun170.pmob8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBx65_I4AYzqgnmJcqIPzqrg9j26_WEVlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515689058078:android:daba15fbe352fcea49030f",
+        "android_client_info": {
+          "package_name": "com.ainun170.post8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBx65_I4AYzqgnmJcqIPzqrg9j26_WEVlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
